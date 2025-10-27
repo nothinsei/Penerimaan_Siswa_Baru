@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #2d3748;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .menu-container {
+            padding: 20px 0;
+        }
+        
+        .menu-title {
+            color: #fff;
+            padding: 15px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-bottom: 2px solid #4a5568;
+            margin-bottom: 10px;
+        }
+        
+        .menu-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .menu-list li {
+            margin: 5px 10px;
+        }
+        
+        .menu-list a {
+            display: block;
+            padding: 12px 20px;
+            color: #e2e8f0;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-size: 14px;
+        }
+        
+        .menu-list a:hover {
+            background: #4a5568;
+            color: #fff;
+            transform: translateX(5px);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+        
+        .menu-list a:active {
+            background: #667eea;
+        }
+        
+        .menu-icon {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <div class="menu-title">📋 MENU</div>
+        <ul class="menu-list">
+            <li><a href="beranda.html" target="content"><span class="menu-icon">🏠</span>Beranda</a></li>
+            <li><a href="persyaratan.html" target="content"><span class="menu-icon">📄</span>Persyaratan</a></li>
+            <li><a href="pendaftaran.html" target="content"><span class="menu-icon">✍️</span>Formulir Pendaftaran</a></li>
+            <li><a href="jadwal.html" target="content"><span class="menu-icon">📅</span>Jadwal & Informasi</a></li>
+        </ul>
+    </div>
+</body>
+</html>

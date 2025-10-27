@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Penerimaan Siswa Baru</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+    </style>
+</head>
+<frameset rows="120px,*,60px" frameborder="0">
+    <frame src="header.html" name="header" noresize scrolling="no">
+    <frameset cols="250px,*">
+        <frame src="menu.html" name="menu" noresize scrolling="auto">
+        <frame src="beranda.html" name="content" scrolling="auto">
+    </frameset>
+    <frame src="footer.html" name="footer" noresize scrolling="no">
+</frameset>
+</html>

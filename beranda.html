@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #f7fafc;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .content {
+            padding: 30px;
+            max-width: 900px;
+        }
+        
+        .welcome-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .welcome-box h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        
+        .welcome-box p {
+            font-size: 16px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .info-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+        
+        .info-card h3 {
+            color: #667eea;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        
+        .info-card p {
+            color: #4a5568;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        
+        .highlight {
+            background: #fff5f5;
+            border-left: 4px solid #f56565;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .highlight h3 {
+            color: #c53030;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div class="welcome-box">
+            <h2>Selamat Datang di Portal PSB Online</h2>
+            <p>Terima kasih telah mengunjungi website Penerimaan Siswa Baru SMK Teknologi Indonesia. 
+            Kami membuka pendaftaran untuk tahun ajaran 2025/2026 dengan berbagai program keahlian unggulan.</p>
+        </div>
+        
+        <div class="highlight">
+            <h3>⚡ Informasi Penting!</h3>
+            <p><strong>Pendaftaran dibuka:</strong> 1 Januari 2025 - 31 Maret 2025</p>
+            <p><strong>Pengumuman:</strong> 15 April 2025</p>
+        </div>
+        
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>📚 Program Keahlian</h3>
+                <p>• Rekayasa Perangkat Lunak<br>
+                   • Teknik Komputer & Jaringan<br>
+                   • Multimedia<br>
+                   • Sistem Informasi Jaringan</p>
+            </div>
+            
+            <div class="info-card">
+                <h3>🏆 Keunggulan</h3>
+                <p>• Fasilitas Lab Modern<br>
+                   • Guru Bersertifikat<br>
+                   • Link & Match Industri<br>
+                   • Program Magang</p>
+            </div>
+            
+            <div class="info-card">
+                <h3>💰 Beasiswa</h3>
+                <p>• Beasiswa Prestasi Akademik<br>
+                   • Beasiswa Kurang Mampu<br>
+                   • Beasiswa Prestasi Non-Akademik<br>
+                   • Keringanan Biaya SPP</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
